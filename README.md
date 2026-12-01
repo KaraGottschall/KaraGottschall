@@ -31,9 +31,11 @@ Minha trajetória começou na área jurídica e avançou para a tecnologia por m
 ## Experiência profissional
 
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/charts/career-pt-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/charts/career-pt-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/charts/career-pt-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/charts/career-pt-light.svg">
-  <img src="assets/charts/career-pt-light.svg" alt="Trajetória: Grupo GPS, julho de 2022 a junho de 2024; Studio Brasuka, setembro de 2024 a dezembro de 2026, vínculo em andamento." width="600">
+  <img src="assets/charts/career-pt-light.svg" alt="Trajetória: Grupo GPS, julho de 2022 a junho de 2024; Studio Brasuka, setembro de 2024 a dezembro de 2026, vínculo em andamento." width="700">
 </picture>
 
 *Referência: dezembro de 2026.*
@@ -63,9 +65,11 @@ Universidade Anhanguera · Interrompida no quinto semestre.
 **SAP — formação em andamento**
 
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/charts/sap-pt-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/charts/sap-pt-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/charts/sap-pt-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/charts/sap-pt-light.svg">
-  <img src="assets/charts/sap-pt-light.svg" alt="Em andamento: ABAP Cloud, ADT e SAP BTP. Próximos temas: CDS e RAP. Objetivo futuro: certificação." width="600">
+  <img src="assets/charts/sap-pt-light.svg" alt="Em andamento: ABAP Cloud, ADT e SAP BTP. Próximos temas: CDS e RAP. Objetivo futuro: certificação." width="700">
 </picture>
 
 **Engenharia de software**  

@@ -31,9 +31,11 @@ I began my career in the legal field and transitioned into technology through au
 ## Professional experience
 
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/charts/career-en-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/charts/career-en-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/charts/career-en-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/charts/career-en-light.svg">
-  <img src="assets/charts/career-en-light.svg" alt="Employment timeline: Grupo GPS, July 2022 to June 2024; Studio Brasuka, September 2024 to December 2026, ongoing." width="600">
+  <img src="assets/charts/career-en-light.svg" alt="Employment timeline: Grupo GPS, July 2022 to June 2024; Studio Brasuka, September 2024 to December 2026, ongoing." width="700">
 </picture>
 
 *Reference: December 2026.*
@@ -63,9 +65,11 @@ Universidade Anhanguera · Discontinued in the fifth semester.
 **SAP — ongoing training**
 
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/charts/sap-en-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/charts/sap-en-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/charts/sap-en-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/charts/sap-en-light.svg">
-  <img src="assets/charts/sap-en-light.svg" alt="Ongoing: ABAP Cloud, ADT and SAP BTP. Next: CDS and RAP. Future goal: certification." width="600">
+  <img src="assets/charts/sap-en-light.svg" alt="Ongoing: ABAP Cloud, ADT and SAP BTP. Next: CDS and RAP. Future goal: certification." width="700">
 </picture>
 
 **Software engineering**  

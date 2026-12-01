@@ -20,3 +20,5 @@
 - Renderizar ambos os idiomas nos temas claro e escuro, em 375, 768 e 1280 pixels, antes de publicar; inspecionar visualmente espaçamento e legibilidade.
 - Distinguir prévias locais da renderização efetiva do GitHub. Informar qualquer limitação.
 - Utilizar a branch main e o histórico do Git; não criar cópias redundantes.
+
+- Nos gráficos, utilizar a família tipográfica de sistema do GitHub, pesos moderados, escalas temporais anuais e cores discretas. Manter variantes específicas para telas estreitas, com rótulos legíveis e sem redução excessiva.
