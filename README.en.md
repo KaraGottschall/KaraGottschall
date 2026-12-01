@@ -12,7 +12,7 @@ Backend · Full-Stack Development · Software Architecture
 
 I develop and maintain enterprise applications with C# and .NET, from data modeling and API implementation to user interface integration. My experience includes legacy application modernization, process automation, and application security.
 
-I began my career in the legal field and transitioned into technology through automation and data analysis. I am currently pursuing a degree in Computer Science and expanding my knowledge of the SAP ecosystem.
+I began my career in the legal field and transitioned into technology through automation and data analysis. I am currently pursuing a degree in Computer Science and expanding my knowledge of enterprise systems, cloud integration, and applied business AI.
 
 ## Technical expertise
 
@@ -52,8 +52,8 @@ Universidade Anhanguera · Discontinued in the fifth semester.
 
 ## Professional development
 
-**SAP — ongoing training**  
-ABAP Cloud, ADT, and SAP BTP. Next topics: CDS and RAP.
+**Enterprise systems — ongoing training**  
+Business processes, cloud ERP, integration, and applied business AI, with a focus on the SAP and Oracle ecosystems.
 
 **Software engineering**  
 Further study in algorithms, architecture, databases, and software quality, with a focus on maintainability, data consistency, testing, and security.
