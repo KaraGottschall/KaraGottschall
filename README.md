@@ -18,6 +18,18 @@ Minha trajetória começou na área jurídica e avançou para a tecnologia por m
 
 ## Competências técnicas
 
+```mermaid
+flowchart TD
+    E["Engenharia de software"]
+    E --- A["Desenvolvimento de aplicações"]
+    E --- B["Dados e arquitetura"]
+    E --- C["Qualidade e operações"]
+    A --- A1["Backend / Frontend"]
+    B --- B1["Persistência / Arquitetura"]
+    C --- C1["Testes / Segurança"]
+    C --- C2["Infraestrutura / Automação"]
+```
+
 | Área | Tecnologias e conhecimentos |
 | :--- | :--- |
 | **Backend** | C#, .NET, ASP.NET Core MVC, APIs REST |
@@ -34,6 +46,30 @@ Minha trajetória começou na área jurídica e avançou para a tecnologia por m
 Priorizo código manutenível, responsabilidades bem definidas, consistência dos dados, testes automatizados, segurança e privacidade. Valorizo decisões técnicas documentadas e ambientes de desenvolvimento reproduzíveis.
 
 ## Experiência profissional
+
+### Linha do tempo profissional
+
+
+```mermaid
+gantt
+    dateFormat YYYY-MM-DD
+    axisFormat %Y
+    todayMarker off
+    Grupo GPS :done, gps, 2022-07-01, 2024-07-01
+    Studio Brasuka :active, brasuka, 2024-09-01, 2026-12-01
+```
+
+**Aproximadamente 4 anos e 3 meses de experiência profissional acumulada.**
+
+Referência: dezembro de 2026. Durações estimadas pelos meses de vínculo declarados, excluindo o intervalo entre as experiências. O vínculo atual é representado até o mês de referência, não até uma data prevista de término.
+
+| Período | Marcos profissionais e acadêmicos |
+| :--- | :--- |
+| 2022 | Grupo GPS — transição do Direito para TI |
+| 2024 | Studio Brasuka — desenvolvimento de software |
+| 2026 | Formação em SAP e ABAP Cloud |
+| 2028 | Previsão de conclusão de Ciência da Computação |
+
 
 ### [Studio Brasuka](https://studiobrasuka.com.br/)
 
@@ -67,5 +103,23 @@ Universidade Anhanguera · Interrompida no quinto semestre
 **SAP — formação em andamento**  
 ABAP Cloud · ABAP Development Tools (ADT) · SAP Business Technology Platform (BTP)
 
+
+### Trajetória de formação SAP
+
+
+```mermaid
+flowchart TD
+    A["Foco atual: ABAP / ADT / SAP BTP"]
+    A --> B["Próximos temas: CDS"]
+    B --> C["Próximos temas: RAP"]
+    C -.-> D["Objetivo futuro: Certificação profissional"]
+```
+
+Roteiro de aprendizagem. Os temas futuros e a certificação são objetivos, não credenciais concluídas.
+
 **Ciência da Computação e engenharia de software**  
 Algoritmos · Arquitetura de sistemas · Bancos de dados · Qualidade de software
+
+## Atividade no GitHub
+
+[Calendário de contribuições](https://github.com/KaraGottschall?tab=overview#contribution-graph) — visualização nativa de atividade do GitHub, sem incorporar detalhes de projetos ou métricas externas.

@@ -18,6 +18,18 @@ I began my career in the legal field and transitioned into technology through au
 
 ## Technical expertise
 
+```mermaid
+flowchart TD
+    E["Software engineering"]
+    E --- A["Application development"]
+    E --- B["Data and architecture"]
+    E --- C["Quality and operations"]
+    A --- A1["Backend / Frontend"]
+    B --- B1["Persistence / Architecture"]
+    C --- C1["Testing / Security"]
+    C --- C2["Infrastructure / Automation"]
+```
+
 | Area | Technologies and knowledge |
 | :--- | :--- |
 | **Backend** | C#, .NET, ASP.NET Core MVC, REST APIs |
@@ -34,6 +46,30 @@ I began my career in the legal field and transitioned into technology through au
 I prioritize maintainable code, clear separation of responsibilities, data consistency, automated testing, security, and privacy. I value documented technical decisions and reproducible development environments.
 
 ## Professional experience
+
+### Career timeline
+
+
+```mermaid
+gantt
+    dateFormat YYYY-MM-DD
+    axisFormat %Y
+    todayMarker off
+    Grupo GPS :done, gps, 2022-07-01, 2024-07-01
+    Studio Brasuka :active, brasuka, 2024-09-01, 2026-12-01
+```
+
+**Approximately 4 years and 3 months of combined professional experience.**
+
+Reference: December 2026. Durations estimated from declared employment months; excludes the gap between roles. The ongoing role is shown through the reference month, not an anticipated end date.
+
+| Period | Career and education milestones |
+| :--- | :--- |
+| 2022 | Grupo GPS — transition from law to IT |
+| 2024 | Studio Brasuka — software development |
+| 2026 | SAP and ABAP Cloud studies |
+| 2028 | Expected Computer Science graduation |
+
 
 ### [Studio Brasuka](https://studiobrasuka.com.br/)
 
@@ -67,5 +103,23 @@ Universidade Anhanguera · Discontinued in the fifth semester
 **SAP — ongoing training**  
 ABAP Cloud · ABAP Development Tools (ADT) · SAP Business Technology Platform (BTP)
 
+
+### SAP learning pathway
+
+
+```mermaid
+flowchart TD
+    A["Current focus: ABAP / ADT / SAP BTP"]
+    A --> B["Next topics: CDS"]
+    B --> C["Next topics: RAP"]
+    C -.-> D["Future goal: Professional certification"]
+```
+
+Learning roadmap only. Future topics and certification are goals, not completed credentials.
+
 **Computer Science and software engineering**  
 Algorithms · System architecture · Databases · Software quality
+
+## GitHub activity
+
+[Contribution calendar](https://github.com/KaraGottschall?tab=overview#contribution-graph) — native GitHub activity view; no project-level details or external metrics are embedded here.

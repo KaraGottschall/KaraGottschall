@@ -14,10 +14,10 @@ Este repositório mantém exclusivamente uma apresentação profissional institu
 
 ## Composição e identidade
 
-- Manter a ordem: identificação e posicionamento, perfil, matriz de competências, princípios de engenharia, experiência, formação e desenvolvimento profissional. Manter os contatos apenas no cabeçalho.
+- Manter a ordem: identificação e posicionamento, perfil, matriz de competências, princípios de engenharia, experiência, formação, desenvolvimento profissional e atividade pública. Manter os contatos apenas no cabeçalho.
 - Utilizar Markdown semântico e recursos HTML compatíveis com o GitHub. Não depender de scripts, CSS externo ou serviços de geração de imagens.
-- Utilizar Markdown nativo, sem monogramas, logotipos, banners ou imagens decorativas.
-- Manter a matriz de competências com duas colunas e textos concisos. Evitar tabelas largas, badges, animações e gráficos de atividade.
+- Utilizar Markdown nativo, sem monogramas, logotipos, banners ou imagens decorativas. Diagramas Mermaid nativos são permitidos para informação objetiva.
+- Manter a matriz de competências com duas colunas e textos concisos. Evitar tabelas largas, badges e animações. Remeter a atividade ao calendário nativo do GitHub, sem incorporar dados de projetos.
 - Expressar princípios de engenharia como prioridades de trabalho, sem alegar maturidade ou resultados não comprovados.
 
 ## Sincronização dos idiomas
@@ -31,3 +31,12 @@ Este repositório mantém exclusivamente uma apresentação profissional institu
 - Conferir contraste, espaçamento, quebra de texto e comportamento da matriz em telas estreitas.
 - Auditar a confidencialidade de todos os arquivos alterados; omitir informações de divulgação incerta.
 - Registrar explicitamente qualquer validação que não tenha sido possível realizar. Publicar somente mudanças pertinentes ao perfil, sem reescrever o histórico.
+
+## Diagramas e indicadores
+
+- Manter os diagramas de competências, trajetória profissional e formação SAP equivalentes nos dois idiomas. Os mapas não expressam níveis de domínio.
+- Utilizar períodos declarados de vínculo, com granularidade mensal. Para vínculos em andamento, usar o mês de referência; nunca projetar uma data de término.
+- Atualizar manualmente a data de referência, o período do gráfico e a duração acumulada nos dois idiomas quando os dados profissionais mudarem. Não confundir duração acumulada com experiência exclusiva em backend.
+- Diferenciar marcos previstos de marcos realizados e trilhas de estudo de credenciais concluídas.
+- Não consultar nem publicar estatísticas de repositórios privados. Não criar rotinas de coleta de atividade ou depender de serviços externos de gráficos.
+- Verificar renderização Mermaid no GitHub antes de declarar a auditoria visual concluída.
