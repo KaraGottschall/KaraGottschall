@@ -30,6 +30,14 @@ Minha trajetória começou na área jurídica e avançou para a tecnologia por m
 
 ## Experiência profissional
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/career-pt-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/charts/career-pt-light.svg">
+  <img src="assets/charts/career-pt-light.svg" alt="Trajetória: Grupo GPS, julho de 2022 a junho de 2024; Studio Brasuka, setembro de 2024 a dezembro de 2026, vínculo em andamento." width="600">
+</picture>
+
+*Referência: dezembro de 2026.*
+
 ### [Studio Brasuka](https://studiobrasuka.com.br/)
 
 **Desenvolvedora de Sistemas** · Setembro de 2024 — presente
@@ -52,8 +60,13 @@ Universidade Anhanguera · Interrompida no quinto semestre.
 
 ## Desenvolvimento profissional
 
-**SAP — formação em andamento**  
-ABAP Cloud, ADT e SAP BTP. Próximos temas: CDS e RAP.
+**SAP — formação em andamento**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/sap-pt-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/charts/sap-pt-light.svg">
+  <img src="assets/charts/sap-pt-light.svg" alt="Em andamento: ABAP Cloud, ADT e SAP BTP. Próximos temas: CDS e RAP. Objetivo futuro: certificação." width="600">
+</picture>
 
 **Engenharia de software**  
 Aprofundamento em algoritmos, arquitetura, bancos de dados e qualidade de software, com foco em manutenibilidade, consistência dos dados, testes e segurança.

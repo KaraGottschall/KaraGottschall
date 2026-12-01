@@ -30,6 +30,14 @@ I began my career in the legal field and transitioned into technology through au
 
 ## Professional experience
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/career-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/charts/career-en-light.svg">
+  <img src="assets/charts/career-en-light.svg" alt="Employment timeline: Grupo GPS, July 2022 to June 2024; Studio Brasuka, September 2024 to December 2026, ongoing." width="600">
+</picture>
+
+*Reference: December 2026.*
+
 ### [Studio Brasuka](https://studiobrasuka.com.br/)
 
 **Software Developer** · September 2024 — present
@@ -52,8 +60,13 @@ Universidade Anhanguera · Discontinued in the fifth semester.
 
 ## Professional development
 
-**SAP — ongoing training**  
-ABAP Cloud, ADT, and SAP BTP. Next topics: CDS and RAP.
+**SAP — ongoing training**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/sap-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/charts/sap-en-light.svg">
+  <img src="assets/charts/sap-en-light.svg" alt="Ongoing: ABAP Cloud, ADT and SAP BTP. Next: CDS and RAP. Future goal: certification." width="600">
+</picture>
 
 **Software engineering**  
 Further study in algorithms, architecture, databases, and software quality, with a focus on maintainability, data consistency, testing, and security.
