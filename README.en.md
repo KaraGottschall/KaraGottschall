@@ -2,66 +2,70 @@
 
 # Kara Gottschall Martins
 
-**Software Developer · Backend & Full-Stack Engineering · Enterprise Applications**
+**Software Developer — .NET & Enterprise Applications**
 
-[LinkedIn](https://www.linkedin.com/in/kgottschall) · [E-mail](mailto:kara.gottschall@outlook.com)
+Backend · Full-Stack Development · Software Architecture
+
+[LinkedIn](https://www.linkedin.com/in/kgottschall) · [Email](mailto:kara.gottschall@outlook.com)
 
 ---
 
 ## Professional profile
 
-Software developer with experience in enterprise applications, backend and full-stack development, systems integration, and legacy application modernization. I work with C#, .NET, and relational databases, from data modeling and feature implementation to interface maintenance, with an emphasis on software architecture, quality, and security.
+I develop and maintain enterprise applications with C# and .NET, from data modeling and API implementation to user interface integration. My experience covers legacy application modernization, process automation, enterprise workflows, security, and relational data persistence.
 
-I am pursuing a degree in Computer Science and furthering my education in software engineering and SAP development, particularly ABAP Cloud and SAP BTP. My previous experience in the legal field informs my understanding of contracts, compliance, and data protection.
+I began my career in the legal field and transitioned into technology through automation and data analysis. I am pursuing a degree in Computer Science and currently expanding my knowledge of the SAP ecosystem, with a focus on ABAP Cloud and SAP BTP.
 
 ## Technical expertise
 
-### Application development
+| Area | Technologies and knowledge |
+| :--- | :--- |
+| **Backend** | C#, .NET, ASP.NET Core MVC, REST APIs |
+| **Frontend** | Angular, Vue.js, Razor, TypeScript, CSS, Bootstrap |
+| **Data and persistence** | SQL Server, MySQL, Dapper, Entity Framework Core |
+| **Architecture** | Layered architecture, SOLID, DDD, Repository Pattern, dependency injection |
+| **Quality** | Automated testing, xUnit, SonarQube, Quality Gates |
+| **Security** | Authentication, authorization, RBAC, CSRF, CSP |
+| **Infrastructure and tools** | Git, GitHub Actions, Docker, AWS S3, Postman |
+| **Automation** | Python, Power Automate |
 
-- **Backend:** C#, .NET, ASP.NET Core MVC, and REST APIs.
-- **Frontend:** Vue.js, Razor, Angular, TypeScript, CSS, and Bootstrap.
-- **Data and persistence:** SQL Server, MySQL, Dapper, and Entity Framework Core.
+## Engineering principles
 
-### Engineering and quality
-
-- **Architecture:** layered architecture, SOLID principles, DDD, Repository Pattern, and dependency injection.
-- **Software quality:** automated testing, xUnit, SonarQube, and Quality Gates.
-- **Security:** authentication, authorization, role-based access control (RBAC), CSRF, and Content Security Policy (CSP).
-- **Tools and infrastructure:** Git, GitHub Actions, Docker, Postman, and AWS S3.
+I prioritize maintainable code, clear separation of responsibilities, data consistency, automated testing, security, and privacy. I value documented technical decisions and reproducible development environments.
 
 ## Professional experience
 
-### Studio Brasuka
+### [Studio Brasuka](https://studiobrasuka.com.br/)
 
 **Software Developer** · September 2024 — present
 
-- Develop and maintain enterprise applications with .NET, Vue.js, and Razor.
-- Implement features, APIs, workflows, and integrated user interfaces.
-- Model data and optimize relational database queries with Dapper.
-- Modernize legacy applications and implement authentication, authorization, security, and code quality measures.
+- Develop enterprise applications with .NET, Vue.js, and Razor, from data modeling to user interface implementation.
+- Implement APIs, approval workflows, operational dashboards, and administrative features.
+- Model relational data and optimize queries using Dapper, SQL Server, and MySQL.
+- Modernize legacy applications toward layered architecture and integrate storage services.
+- Implement authentication, authorization, security controls, and code quality practices.
 
-### Grupo GPS
+### [Grupo GPS](https://gpssa.com.br/)
 
 **IT Systems Analyst** · July 2022 — June 2024
 
-- Developed internal systems with Angular and NestJS.
-- Automated processes and processed data using Python and Power Automate.
-- Implemented interfaces and access controls for management information.
-- Supported contractual compliance and data protection in information integration processes.
+- Transitioned from the legal field to IT through process automation and data analysis.
+- Developed internal systems with Angular and NestJS, including interfaces and access controls for management information.
+- Automated contract analysis and recurring reports using Python and Power Automate.
+- Supported contractual compliance and data protection under Brazil's General Data Protection Law (LGPD) in information integration processes.
 
 ## Education
 
 **Bachelor's degree in Computer Science**  
-Universidade Anhanguera · In progress · Expected graduation: 2028
+[Universidade Anhanguera](https://www.anhanguera.com/) · In progress · Expected graduation: 2028
 
 **Undergraduate studies in Law**  
 Universidade Anhanguera · Discontinued in the fifth semester
 
 ## Professional development
 
-- **SAP:** ongoing training in ABAP Cloud, ABAP Development Tools (ADT), and SAP Business Technology Platform (BTP).
-- **Computer Science and software engineering:** further study in algorithms, system architecture, databases, and software quality.
+**SAP — ongoing training**  
+ABAP Cloud · ABAP Development Tools (ADT) · SAP Business Technology Platform (BTP)
 
----
-
-**Professional contact:** [LinkedIn](https://www.linkedin.com/in/kgottschall) · [E-mail](mailto:kara.gottschall@outlook.com)
+**Computer Science and software engineering**  
+Algorithms · System architecture · Databases · Software quality

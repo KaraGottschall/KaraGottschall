@@ -2,7 +2,9 @@
 
 # Kara Gottschall Martins
 
-**Desenvolvedora de software · Backend & Fullstack · Aplicações corporativas**
+**Desenvolvedora de software — .NET e aplicações corporativas**
+
+Backend · Fullstack · Arquitetura de software
 
 [LinkedIn](https://www.linkedin.com/in/kgottschall) · [E-mail](mailto:kara.gottschall@outlook.com)
 
@@ -10,58 +12,60 @@
 
 ## Perfil profissional
 
-Desenvolvedora de software com experiência em aplicações corporativas, desenvolvimento backend e fullstack, integração de sistemas e modernização de aplicações legadas. Atuo com C#, .NET e bancos de dados relacionais, da modelagem e implementação de funcionalidades à manutenção de interfaces, com atenção à arquitetura, qualidade e segurança do software.
+Desenvolvo e mantenho aplicações corporativas com C# e .NET, atuando da modelagem de dados e implementação de APIs à integração de interfaces. Minha experiência abrange modernização de sistemas legados, automação de processos, workflows corporativos, segurança e persistência relacional.
 
-Curso Ciência da Computação e complemento minha formação com estudos em engenharia de software e desenvolvimento no ecossistema SAP, especialmente ABAP Cloud e SAP BTP. Minha experiência anterior na área jurídica contribui para a compreensão de contratos, conformidade e proteção de dados.
+Minha trajetória começou na área jurídica e avançou para a tecnologia por meio da automação e da análise de dados. Curso Ciência da Computação e atualmente amplio minha formação para o ecossistema SAP, com foco em ABAP Cloud e SAP BTP.
 
 ## Competências técnicas
 
-### Desenvolvimento de aplicações
+| Área | Tecnologias e conhecimentos |
+| :--- | :--- |
+| **Backend** | C#, .NET, ASP.NET Core MVC, APIs REST |
+| **Frontend** | Angular, Vue.js, Razor, TypeScript, CSS, Bootstrap |
+| **Dados e persistência** | SQL Server, MySQL, Dapper, Entity Framework Core |
+| **Arquitetura** | Arquitetura em camadas, SOLID, DDD, Repository Pattern, injeção de dependência |
+| **Qualidade** | Testes automatizados, xUnit, SonarQube, Quality Gates |
+| **Segurança** | Autenticação, autorização, RBAC, CSRF, CSP |
+| **Infraestrutura e ferramentas** | Git, GitHub Actions, Docker, AWS S3, Postman |
+| **Automação** | Python, Power Automate |
 
-- **Backend:** C#, .NET, ASP.NET Core MVC e APIs REST.
-- **Frontend:** Vue.js, Razor, Angular, TypeScript, CSS e Bootstrap.
-- **Dados e persistência:** SQL Server, MySQL, Dapper e Entity Framework Core.
+## Princípios de engenharia
 
-### Engenharia e qualidade
-
-- **Arquitetura:** arquitetura em camadas, princípios SOLID, DDD, Repository Pattern e injeção de dependência.
-- **Qualidade de software:** testes automatizados, xUnit, SonarQube e Quality Gates.
-- **Segurança:** autenticação, autorização, controle de acesso baseado em papéis (RBAC), CSRF e Content Security Policy (CSP).
-- **Ferramentas e infraestrutura:** Git, GitHub Actions, Docker, Postman e AWS S3.
+Priorizo código manutenível, responsabilidades bem definidas, consistência dos dados, testes automatizados, segurança e privacidade. Valorizo decisões técnicas documentadas e ambientes de desenvolvimento reproduzíveis.
 
 ## Experiência profissional
 
-### Studio Brasuka
+### [Studio Brasuka](https://studiobrasuka.com.br/)
 
 **Desenvolvedora de Sistemas** · Setembro de 2024 — presente
 
-- Desenvolvimento e manutenção de aplicações corporativas com .NET, Vue.js e Razor.
-- Implementação de funcionalidades, APIs, workflows e interfaces integradas.
-- Modelagem de dados e otimização de consultas em bancos relacionais com Dapper.
-- Modernização de aplicações legadas e implementação de mecanismos de autenticação, autorização, segurança e qualidade de código.
+- Desenvolvimento fullstack de aplicações corporativas com .NET, Vue.js e Razor, da modelagem à implementação de interfaces.
+- Implementação de APIs, workflows de aprovação, painéis operacionais e funcionalidades administrativas.
+- Modelagem relacional e otimização de consultas com Dapper, SQL Server e MySQL.
+- Modernização de aplicações legadas para arquitetura em camadas e integração com serviços de armazenamento.
+- Implementação de autenticação, autorização, controles de segurança e práticas de qualidade de código.
 
-### Grupo GPS
+### [Grupo GPS](https://gpssa.com.br/)
 
 **Analista de Sistemas de TI** · Julho de 2022 — junho de 2024
 
-- Desenvolvimento de sistemas internos com Angular e NestJS.
-- Automação de processos e tratamento de dados com Python e Power Automate.
-- Implementação de interfaces e controle de acesso a informações gerenciais.
-- Apoio à conformidade contratual e à proteção de dados em processos de integração de informações.
+- Transição da área jurídica para TI por meio da automação de processos e da análise de dados.
+- Desenvolvimento de sistemas internos com Angular e NestJS, incluindo interfaces e controle de acesso a informações gerenciais.
+- Automação de análises contratuais e relatórios recorrentes com Python e Power Automate.
+- Apoio à conformidade contratual e à proteção de dados (LGPD) em processos de integração de informações.
 
 ## Formação acadêmica
 
 **Bacharelado em Ciência da Computação**  
-Universidade Anhanguera · Em andamento · Previsão de conclusão: 2028
+[Universidade Anhanguera](https://www.anhanguera.com/) · Em andamento · Previsão de conclusão: 2028
 
-**Bacharelado em Direito**  
-Universidade Anhanguera · Graduação interrompida no quinto semestre
+**Graduação em Direito**  
+Universidade Anhanguera · Interrompida no quinto semestre
 
 ## Desenvolvimento profissional
 
-- **SAP:** formação em andamento em ABAP Cloud, ABAP Development Tools (ADT) e SAP Business Technology Platform (BTP).
-- **Ciência da Computação e engenharia de software:** aprofundamento em algoritmos, arquitetura de sistemas, bancos de dados e qualidade de software.
+**SAP — formação em andamento**  
+ABAP Cloud · ABAP Development Tools (ADT) · SAP Business Technology Platform (BTP)
 
----
-
-**Contato profissional:** [LinkedIn](https://www.linkedin.com/in/kgottschall) · [E-mail](mailto:kara.gottschall@outlook.com)
+**Ciência da Computação e engenharia de software**  
+Algoritmos · Arquitetura de sistemas · Bancos de dados · Qualidade de software

@@ -14,11 +14,11 @@ Este repositório mantém exclusivamente uma apresentação profissional institu
 
 ## Composição e identidade
 
-- Manter a ordem: identificação e posicionamento, perfil, competências, experiência, formação, desenvolvimento profissional e contato.
+- Manter a ordem: identificação e posicionamento, perfil, matriz de competências, princípios de engenharia, experiência, formação e desenvolvimento profissional. Manter os contatos apenas no cabeçalho.
 - Utilizar Markdown semântico e recursos HTML compatíveis com o GitHub. Não depender de scripts, CSS externo ou serviços de geração de imagens.
-- Utilizar exclusivamente os vetores KG em `assets/brand/`. Preservar o caminho composto, as proporções e a área de respiro; não redesenhar o símbolo.
-- `kg-light.svg` contém a polaridade positiva para superfícies claras; `kg-dark.svg` contém a polaridade negativa para superfícies escuras.
-- Manter texto profissional selecionável e legível sem imagens. Evitar tabelas largas, badges, animações e gráficos de atividade.
+- Utilizar Markdown nativo, sem monogramas, logotipos, banners ou imagens decorativas.
+- Manter a matriz de competências com duas colunas e textos concisos. Evitar tabelas largas, badges, animações e gráficos de atividade.
+- Expressar princípios de engenharia como prioridades de trabalho, sem alegar maturidade ou resultados não comprovados.
 
 ## Sincronização dos idiomas
 
@@ -26,8 +26,8 @@ Este repositório mantém exclusivamente uma apresentação profissional institu
 
 ## Validação antes de publicar
 
-- Conferir diferenças no Git, consistência semântica dos idiomas, links relativos, arquivos SVG e ausência de dependências externas de renderização.
+- Conferir diferenças no Git, consistência semântica dos idiomas, links relativos e ausência de dependências externas de renderização.
 - Verificar a renderização efetiva nos temas claro e escuro, em desktop e nas larguras aproximadas de 375, 768 e 1280 px.
-- Conferir contraste, espaçamento, redimensionamento, quebra de texto, ausência de rolagem horizontal e textos alternativos.
+- Conferir contraste, espaçamento, quebra de texto e comportamento da matriz em telas estreitas.
 - Auditar a confidencialidade de todos os arquivos alterados; omitir informações de divulgação incerta.
 - Registrar explicitamente qualquer validação que não tenha sido possível realizar. Publicar somente mudanças pertinentes ao perfil, sem reescrever o histórico.
