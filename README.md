@@ -12,7 +12,7 @@ Backend · Fullstack · Arquitetura de software
 
 Desenvolvo e mantenho aplicações corporativas com C# e .NET, da modelagem de dados e implementação de APIs à integração de interfaces. Minha experiência inclui modernização de sistemas legados, automação de processos e segurança de aplicações.
 
-Minha trajetória começou na área jurídica e avançou para a tecnologia por meio da automação e da análise de dados. Atualmente curso Ciência da Computação e amplio minha formação no ecossistema SAP.
+Minha trajetória começou na área jurídica e avançou para a tecnologia por meio da automação e da análise de dados. Atualmente curso Ciência da Computação e amplio minha formação em sistemas empresariais, integração em nuvem e inteligência artificial aplicada aos negócios.
 
 ## Competências técnicas
 
@@ -52,8 +52,8 @@ Universidade Anhanguera · Interrompida no quinto semestre.
 
 ## Desenvolvimento profissional
 
-**SAP — formação em andamento**  
-ABAP Cloud, ADT e SAP BTP. Próximos temas: CDS e RAP.
+**Sistemas empresariais — formação em andamento**  
+Processos de negócio, ERP em nuvem, integrações e inteligência artificial aplicada, com foco nos ecossistemas SAP e Oracle.
 
 **Engenharia de software**  
 Aprofundamento em algoritmos, arquitetura, bancos de dados e qualidade de software, com foco em manutenibilidade, consistência dos dados, testes e segurança.
