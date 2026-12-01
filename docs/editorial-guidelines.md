@@ -16,7 +16,7 @@ Este repositório mantém exclusivamente uma apresentação profissional institu
 
 - Manter a ordem: identificação e posicionamento, perfil, matriz de competências, princípios de engenharia, experiência, formação, desenvolvimento profissional e atividade pública. Manter os contatos apenas no cabeçalho.
 - Utilizar Markdown semântico e recursos HTML compatíveis com o GitHub. Não depender de scripts, CSS externo ou serviços de geração de imagens.
-- Utilizar Markdown nativo, sem monogramas, logotipos, banners ou imagens decorativas. Diagramas Mermaid nativos são permitidos para informação objetiva.
+- Utilizar Markdown nativo, sem monogramas, logotipos, banners ou imagens decorativas. Gráficos informativos estáticos em SVG são permitidos; utilizar variantes clara e escura, sem controles interativos nem imagens decorativas.
 - Manter a matriz de competências com duas colunas e textos concisos. Evitar tabelas largas, badges e animações. Remeter a atividade ao calendário nativo do GitHub, sem incorporar dados de projetos.
 - Expressar princípios de engenharia como prioridades de trabalho, sem alegar maturidade ou resultados não comprovados.
 
@@ -34,9 +34,9 @@ Este repositório mantém exclusivamente uma apresentação profissional institu
 
 ## Diagramas e indicadores
 
-- Manter os diagramas de competências, trajetória profissional e formação SAP equivalentes nos dois idiomas. Os mapas não expressam níveis de domínio.
+- Manter os diagramas de competências, trajetória profissional e formação SAP equivalentes nos dois idiomas. O mapa de competências é conceitual, não representa arquitetura de projeto e não expressa níveis de domínio.
 - Utilizar períodos declarados de vínculo, com granularidade mensal. Para vínculos em andamento, usar o mês de referência; nunca projetar uma data de término.
 - Atualizar manualmente a data de referência, o período do gráfico e a duração acumulada nos dois idiomas quando os dados profissionais mudarem. Não confundir duração acumulada com experiência exclusiva em backend.
 - Diferenciar marcos previstos de marcos realizados e trilhas de estudo de credenciais concluídas.
 - Não consultar nem publicar estatísticas de repositórios privados. Não criar rotinas de coleta de atividade ou depender de serviços externos de gráficos.
-- Verificar renderização Mermaid no GitHub antes de declarar a auditoria visual concluída.
+- Manter os SVGs em `assets/charts/`, com textos alternativos, dimensões explícitas e geometria compacta. Usar `picture` com variantes por tema; preservar alternativas textuais no Markdown. Verificar a renderização real no GitHub antes de declarar a auditoria visual concluída.

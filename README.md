@@ -18,17 +18,11 @@ Minha trajetória começou na área jurídica e avançou para a tecnologia por m
 
 ## Competências técnicas
 
-```mermaid
-flowchart TD
-    E["Engenharia de software"]
-    E --- A["Desenvolvimento de aplicações"]
-    E --- B["Dados e arquitetura"]
-    E --- C["Qualidade e operações"]
-    A --- A1["Backend / Frontend"]
-    B --- B1["Persistência / Arquitetura"]
-    C --- C1["Testes / Segurança"]
-    C --- C2["Infraestrutura / Automação"]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/expertise-pt-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/charts/expertise-pt-light.svg">
+  <img src="assets/charts/expertise-pt-light.svg" alt="Engenharia de aplicações: interfaces, backend, dados e disciplinas transversais." width="640">
+</picture>
 
 | Área | Tecnologias e conhecimentos |
 | :--- | :--- |
@@ -47,29 +41,15 @@ Priorizo código manutenível, responsabilidades bem definidas, consistência do
 
 ## Experiência profissional
 
-### Linha do tempo profissional
-
-
-```mermaid
-gantt
-    dateFormat YYYY-MM-DD
-    axisFormat %Y
-    todayMarker off
-    Grupo GPS :done, gps, 2022-07-01, 2024-07-01
-    Studio Brasuka :active, brasuka, 2024-09-01, 2026-12-01
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/career-pt-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/charts/career-pt-light.svg">
+  <img src="assets/charts/career-pt-light.svg" alt="Grupo GPS: julho de 2022 a junho de 2024. Studio Brasuka: setembro de 2024 até o presente, referência dezembro de 2026." width="640">
+</picture>
 
 **Aproximadamente 4 anos e 3 meses de experiência profissional acumulada.**
 
-Referência: dezembro de 2026. Durações estimadas pelos meses de vínculo declarados, excluindo o intervalo entre as experiências. O vínculo atual é representado até o mês de referência, não até uma data prevista de término.
-
-| Período | Marcos profissionais e acadêmicos |
-| :--- | :--- |
-| 2022 | Grupo GPS — transição do Direito para TI |
-| 2024 | Studio Brasuka — desenvolvimento de software |
-| 2026 | Formação em SAP e ABAP Cloud |
-| 2028 | Previsão de conclusão de Ciência da Computação |
-
+Até dezembro de 2026; estimativa pelos meses de vínculo, excluindo o intervalo entre as experiências.
 
 ### [Studio Brasuka](https://studiobrasuka.com.br/)
 
@@ -103,19 +83,15 @@ Universidade Anhanguera · Interrompida no quinto semestre
 **SAP — formação em andamento**  
 ABAP Cloud · ABAP Development Tools (ADT) · SAP Business Technology Platform (BTP)
 
-
 ### Trajetória de formação SAP
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/sap-pt-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/charts/sap-pt-light.svg">
+  <img src="assets/charts/sap-pt-light.svg" alt="Atual: ABAP Cloud, ADT e BTP. Próximos temas: CDS e RAP. Objetivo futuro: certificação." width="640">
+</picture>
 
-```mermaid
-flowchart TD
-    A["Foco atual: ABAP / ADT / SAP BTP"]
-    A --> B["Próximos temas: CDS"]
-    B --> C["Próximos temas: RAP"]
-    C -.-> D["Objetivo futuro: Certificação profissional"]
-```
-
-Roteiro de aprendizagem. Os temas futuros e a certificação são objetivos, não credenciais concluídas.
+Próximos temas: CDS e RAP. A certificação profissional permanece como objetivo futuro.
 
 **Ciência da Computação e engenharia de software**  
 Algoritmos · Arquitetura de sistemas · Bancos de dados · Qualidade de software

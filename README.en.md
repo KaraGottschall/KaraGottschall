@@ -18,17 +18,11 @@ I began my career in the legal field and transitioned into technology through au
 
 ## Technical expertise
 
-```mermaid
-flowchart TD
-    E["Software engineering"]
-    E --- A["Application development"]
-    E --- B["Data and architecture"]
-    E --- C["Quality and operations"]
-    A --- A1["Backend / Frontend"]
-    B --- B1["Persistence / Architecture"]
-    C --- C1["Testing / Security"]
-    C --- C2["Infrastructure / Automation"]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/expertise-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/charts/expertise-en-light.svg">
+  <img src="assets/charts/expertise-en-light.svg" alt="Application engineering: interfaces, backend, data and cross-cutting disciplines." width="640">
+</picture>
 
 | Area | Technologies and knowledge |
 | :--- | :--- |
@@ -47,29 +41,15 @@ I prioritize maintainable code, clear separation of responsibilities, data consi
 
 ## Professional experience
 
-### Career timeline
-
-
-```mermaid
-gantt
-    dateFormat YYYY-MM-DD
-    axisFormat %Y
-    todayMarker off
-    Grupo GPS :done, gps, 2022-07-01, 2024-07-01
-    Studio Brasuka :active, brasuka, 2024-09-01, 2026-12-01
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/career-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/charts/career-en-light.svg">
+  <img src="assets/charts/career-en-light.svg" alt="Grupo GPS: July 2022 to June 2024. Studio Brasuka: September 2024 to present, reference December 2026." width="640">
+</picture>
 
 **Approximately 4 years and 3 months of combined professional experience.**
 
-Reference: December 2026. Durations estimated from declared employment months; excludes the gap between roles. The ongoing role is shown through the reference month, not an anticipated end date.
-
-| Period | Career and education milestones |
-| :--- | :--- |
-| 2022 | Grupo GPS — transition from law to IT |
-| 2024 | Studio Brasuka — software development |
-| 2026 | SAP and ABAP Cloud studies |
-| 2028 | Expected Computer Science graduation |
-
+As of December 2026; estimated from employment months, excluding the gap between roles.
 
 ### [Studio Brasuka](https://studiobrasuka.com.br/)
 
@@ -103,19 +83,15 @@ Universidade Anhanguera · Discontinued in the fifth semester
 **SAP — ongoing training**  
 ABAP Cloud · ABAP Development Tools (ADT) · SAP Business Technology Platform (BTP)
 
-
 ### SAP learning pathway
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/sap-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/charts/sap-en-light.svg">
+  <img src="assets/charts/sap-en-light.svg" alt="Current: ABAP Cloud, ADT, BTP. Next: CDS and RAP. Future goal: certification." width="640">
+</picture>
 
-```mermaid
-flowchart TD
-    A["Current focus: ABAP / ADT / SAP BTP"]
-    A --> B["Next topics: CDS"]
-    B --> C["Next topics: RAP"]
-    C -.-> D["Future goal: Professional certification"]
-```
-
-Learning roadmap only. Future topics and certification are goals, not completed credentials.
+Next topics: CDS and RAP. Professional certification remains a future goal.
 
 **Computer Science and software engineering**  
 Algorithms · System architecture · Databases · Software quality
