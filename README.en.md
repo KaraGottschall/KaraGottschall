@@ -1,11 +1,5 @@
 [Português](README.md) · **English**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/kg-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/brand/kg-light.svg">
-  <img alt="KG" src="assets/brand/kg-light.svg" width="92" height="75">
-</picture>
-
 # Kara Gottschall Martins
 
 **Software Developer · Backend & Full-Stack Engineering · Enterprise Applications**
